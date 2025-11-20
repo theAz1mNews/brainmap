@@ -1,0 +1,11 @@
+
+[17-Feb-2025 09:55:51 Asia/Almaty] Invalid data received: {"id":5,"answers":["vhjhk","vhjvhjvhjk","vjhvhkkjhvvhj","vhjvjhvjh","hjvhjvkjkhvvhj","jhvhvjjvhvj","hjvhvjh","vjhvjhvjh","jhvvhjjhvjhv"]}
+[17-Feb-2025 09:56:00 Asia/Almaty] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /var/www/vhosts/brainmap.kz/httpdocs/phps/update_tasks/plus.php:26
+Stack trace:
+#0 {main}
+  thrown in /var/www/vhosts/brainmap.kz/httpdocs/phps/update_tasks/plus.php on line 26
+[17-Feb-2025 09:56:39 Asia/Almaty] MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = 5' at line 12
+[17-Feb-2025 09:56:46 Asia/Almaty] MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = 5' at line 12
+[17-Feb-2025 09:57:12 Asia/Almaty] MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = 5' at line 12
+[17-Feb-2025 09:57:38 Asia/Almaty] MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = 5' at line 12
+[17-Feb-2025 09:57:39 Asia/Almaty] MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = 5' at line 12
